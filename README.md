@@ -6,7 +6,7 @@ EE Student @ **Institute of Science Tokyo** | Semiconductor Lasers, Embedded DSP
 
 ### ⚡️ About Me
 
-- 🔎 **Name**: 飯塚 思温 / Shion IITSUKA
+- 🔎 **Name**: Lucmir / Shion IITSUKA
 - 🎓 **Affiliation**: Institute of Science Tokyo — Electrical and Electronic Engineering (EEE)
 - 🔬 **Research**: Semiconductor Lasers & Photonics
 - 🛠️ **Focus Areas**: Embedded Audio DSP (STM32 / C++), Digital Hardware (SystemVerilog / RISC-V), Electromagnetic Simulation (FDTD), and Full-Stack Web / Linux Systems
