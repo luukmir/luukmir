@@ -1,4 +1,4 @@
-# Hi, I'm Lucmir (Shion IITSUKA) 👋
+# Hi, I'm Lucmir👋
 
 EE Student @ **Institute of Science Tokyo** | Semiconductor Lasers, Embedded DSP & Full-Stack Web
 
