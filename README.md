@@ -32,8 +32,8 @@ Semiconductor lasers, embedded audio DSP, digital hardware, and web/Linux system
 
 ## Stack
 
-- Embedded / Hardware: C, C++, SystemVerilog, STM32, CMake, Verilator
-- Web / Systems: TypeScript, React, Next.js, Python, PostgreSQL, Docker, Linux
+- C, C++, STM32
+- TypeScript, React, Python
 
 ## Stats
 
