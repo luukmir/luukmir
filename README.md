@@ -32,8 +32,7 @@ Semiconductor lasers, embedded audio DSP, digital hardware, and web/Linux system
 
 ## Stack
 
-- C, C++, STM32
-- TypeScript, React, Python
+C, C++, STM32, TypeScript, React, Python
 
 ## Stats
 
